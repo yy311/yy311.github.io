@@ -4,26 +4,16 @@ layout: page
 
 #### Current Research Interests: 
 
-System Identification, Control, Optimization and Machine Learning with applications to the understanding and (re-)design of natural (biomedicine) and man-made systems (manufacturing, robotics). 
+System Identification, Control and Optimization with applications to the understanding and (re-)design of natural (biomedicine) and man-made systems (manufacturing, robotics). 
 
-
-#### Testbed in my lab:
-
-Quadrotors (Vicon Motion Capture System, Crazyflie 2.0)
-
-Robots (UR3, Kinect, ...)
-
-Hypersim 
-
-GPU cluster (Nvidia 1080, ...)
 
 #### Group at Huazhong UST: 
 
-Faculty: Prof. Yong Zhang, Prof. Chao Deng, Dr. Renzhi Lu, Dr. Junyang Jin, Dr. Cheng Cheng, Dr. Zuogong Yue, Dr. Guijun Ma, Dr. Yi Shen
+Faculty: Dr. Cheng Cheng, Dr. Zuogong Yue, Dr. Guijun Ma, Dr. Yi Shen, Prof. Yong Zhang, Dr. Junyang Jin
 
-Assitant: Mrs Qin Yang, Mrs Yumei Zhang
+Assitant: Mrs Yumei Zhang
 
-Postdocs: Dr. Xiuting Li (PhD Maths HUST, 2016-2020, first job: associate professor, HAU), Dr. Cheng Cheng (PhD Imperial College London, 2018-2020, first job: lecturer, HUST), Dr. Wei He (PHD HUST, 2017-2020, first job: lecturer, HUST),  Dr. Shaolin Ran (PhD Wuhan University of Technology, 2020-2023), Dr. Guijun Ma, Dr. Yi Shen, Dr. Zhexuan Zeng, Dr. Xuechun Qiao
+Postdocs: Dr. Xiuting Li (PhD Maths HUST, 2016-2020, first job: associate professor, HAU), Dr. Cheng Cheng (PhD Imperial College London, 2018-2020, first job: lecturer, HUST), Dr. Wei He (PHD HUST, 2017-2020, first job: lecturer, HUST),  Dr. Shaolin Ran (PhD Wuhan University of Technology, 2020-2023), Dr. Guijun Ma (PhD HUST, 2022-2025, first job: lecturer, HUST), Dr. Yi Shen(PhD HUST, 2022-2025, first job: lecturer, HUST), Dr. Zhexuan Zeng, Dr. Xuechun Qiao, Dr. Feng Hua
 
 PhDs:  (Ongoing) Feng Hua, Qianjun Liu, Zelin Deng, Chaoying Yang, Xiaohua Li, Xing Liu, Yinuo Jiang, Jiayu Fang, Yang Shu, Chang Liu, Xiaoxiao Lu, Zhou Deng, Jiahao Shi
 
